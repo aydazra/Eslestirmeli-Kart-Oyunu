@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "601394393024",
+    "project_id": "kartuygulamasi-cb349",
+    "storage_bucket": "kartuygulamasi-cb349.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:601394393024:android:57e029b9b26050b690a225",
+        "android_client_info": {
+          "package_name": "com.example.kart_oyunu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD24q8DNeqaE2jPUzVsD4EpNd-NBHUZCwU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

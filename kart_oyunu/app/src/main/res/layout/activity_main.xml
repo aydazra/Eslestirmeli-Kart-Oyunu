@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        tools:layout_editor_absoluteX="87dp"
+        tools:layout_editor_absoluteY="0dp">
+
+        <TextView
+            android:id="@+id/bilgiTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="isminizi giriniz " />
+
+        <EditText
+            android:id="@+id/isimeditText2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="text"
+            android:text="İSMİNİZ:" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/KOLAY"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="KOLAY" />
+
+            <Button
+                android:id="@+id/ORTA"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="ORTA" />
+
+            <Button
+                android:id="@+id/ZOR"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="ZOR" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/oyunaBaslabutton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="oyuna başla" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
